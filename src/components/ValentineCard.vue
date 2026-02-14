@@ -84,7 +84,7 @@ const sparkStyle = (index) => {
             >
                 <!-- Front face -->
                 <div
-                    class="absolute w-full h-full backface-hidden rounded-[36px] shadow-3xl overflow-hidden bg-gradient-to-br from-rose-50 via-pink-100 to-rose-200 flex flex-col items-center justify-center p-6 border-[7px] border-pink-500 ring-4 ring-pink-200/50"
+                    class="absolute w-full h-full backface-hidden rounded-[36px] shadow-3xl overflow-hidden bg-gradient-to-br from-[#fff7fb] via-[#ffdbea] to-[#ffc6dd] flex flex-col items-center justify-center p-6 border-[7px] border-white/80 ring-4 ring-rose-200/80"
                 >
                     <!-- shimmer overlay -->
                     <div class="absolute inset-0 pointer-events-none">
@@ -189,11 +189,6 @@ const sparkStyle = (index) => {
                     <div
                         class="relative z-10 flex flex-col items-center gap-4 text-center"
                     >
-                        <p
-                            class="text-sm uppercase tracking-[0.4em] text-pink-400"
-                        >
-                            14 de Febrero
-                        </p>
                         <h1
                             class="text-4xl font-bold text-pink-600 font-serif drop-shadow-sm animate-pulse"
                         >
@@ -219,7 +214,7 @@ const sparkStyle = (index) => {
 
                 <!-- Back face -->
                 <div
-                    class="absolute w-full h-full backface-hidden rotate-y-180 rounded-[36px] shadow-3xl overflow-hidden bg-white/95 backdrop-blur-md flex flex-col items-center justify-center p-8 border-[7px] border-pink-300 ring-4 ring-pink-100/50"
+                    class="absolute w-full h-full backface-hidden rotate-y-180 rounded-[36px] shadow-3xl overflow-hidden bg-gradient-to-br from-[#fff7fb] via-[#ffdbea] to-[#ffc6dd] flex flex-col items-center justify-center p-8 border-[7px] border-white/80 ring-4 ring-rose-200/80"
                 >
                     <div
                         class="absolute top-0 left-0 w-full h-3 bg-gradient-to-r from-pink-300 via-rose-300 to-pink-300"

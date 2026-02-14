@@ -1,5 +1,13 @@
 <script setup>
 import ValentineCard from "./components/ValentineCard.vue";
+import { computed } from "vue";
+
+const urlParams = new URLSearchParams(window.location.search);
+
+const recipientName = computed(
+    () => urlParams.get("recipient") || "Yeraldine Lambraño",
+);
+const senderName = computed(() => urlParams.get("sender") || "Carlos Ramos");
 
 const SPARKLES = Array.from({ length: 30 }).map(() => ({
     left: Math.random() * 100,
@@ -22,18 +30,18 @@ const sparkleStyle = (index) => {
 
 <template>
     <div
-        class="min-h-screen w-full bg-gradient-to-br from-[#2b0a1f] via-[#4a0f3c] to-[#08050a] flex items-center justify-center overflow-hidden relative font-sans text-white"
+        class="h-screen w-full bg-gradient-to-br from-[#14000b] via-[#2d0630] to-[#020104] flex items-center justify-center overflow-hidden relative font-sans text-white"
     >
         <!-- Layered glow clouds -->
         <div class="absolute inset-0 pointer-events-none">
             <div
-                class="absolute -top-32 -left-24 w-[480px] h-[480px] bg-pink-500/35 blur-[150px] animate-throb"
+                class="absolute -top-32 -left-24 w-[520px] h-[520px] bg-pink-500/20 blur-[140px] animate-throb"
             ></div>
             <div
-                class="absolute top-1/3 right-0 w-[420px] h-[420px] bg-purple-600/25 blur-[140px] animate-throb delay-500"
+                class="absolute top-1/3 right-0 w-[460px] h-[460px] bg-purple-700/20 blur-[150px] animate-throb delay-500"
             ></div>
             <div
-                class="absolute bottom-0 left-1/4 w-[520px] h-[520px] bg-fuchsia-500/20 blur-[180px] animate-throb-slow"
+                class="absolute bottom-0 left-1/4 w-[560px] h-[560px] bg-fuchsia-500/15 blur-[180px] animate-throb-slow"
             ></div>
         </div>
 
@@ -88,8 +96,8 @@ const sparkleStyle = (index) => {
         <!-- Main content -->
         <main class="relative z-10 flex flex-col items-center gap-8 p-4">
             <ValentineCard
-                recipient-name="Yeraldine Lambraño"
-                sender-name="Carlos Ramos"
+                :recipient-name="recipientName"
+                :sender-name="senderName"
             />
         </main>
     </div>
